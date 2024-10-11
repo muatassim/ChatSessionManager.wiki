@@ -44,7 +44,7 @@ To get started with the ChatHistoryManager, follow these steps:
 
    Constructor: [FromKeyedServices(nameof(CosmosChatHistoryDataService))] IChatHistoryDataService dataService
 
-## Contribution Guidelines**
+## Contribution Guidelines
 We welcome contributions! Please follow these steps:
 
 Fork the repository.
@@ -58,7 +58,7 @@ Push to the branch (git push origin feature-branch).
 Open a Pull Request.
 
 License
-This project is licensed under the MIT License - see the [LICENSE](https://license/) file for details.
+This project is licensed under the MIT License - see the [LICENSE](https://github.com/muatassim/ChatSessionManager/blob/main/LICENSE ) file for details.
 
 
 
