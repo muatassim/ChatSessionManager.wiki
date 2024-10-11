@@ -44,7 +44,7 @@ To get started with the ChatHistoryManager, follow these steps:
 
    Constructor: [FromKeyedServices(nameof(CosmosChatHistoryDataService))] IChatHistoryDataService dataService
 
-Contribution Guidelines
+**## Contribution Guidelines**
 We welcome contributions! Please follow these steps:
 
 Fork the repository.
