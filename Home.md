@@ -1,74 +1,17 @@
-ChatSessionManager Wiki
-Overview
-ChatHistoryManager is a robust and scalable solution designed to store and query chat history data for AI applications. This repository contains the core components necessary to seamlessly integrate chat session storage into your AI-driven applications. It supports multiple implementations, including Azure AI Search and Cosmos DB.
+## ChatSessionManager Wiki# 
 
-Features
-Efficient Data Storage: Store chat sessions in a structured format.
+# Overview
+## ChatHistoryManager is a robust and scalable solution designed to store and query chat history data for AI applications. This repository contains the core components necessary to seamlessly integrate chat session storage into your AI-driven applications. It supports multiple implementations, including Azure AI Search and Cosmos DB.
 
-Easy Retrieval: Query and retrieve chat sessions quickly.
+## Features
+* Efficient Data Storage: Store chat sessions in a structured format.
 
-Scalability: Designed to handle large volumes of chat data.
+* Easy Retrieval: Query and retrieve chat sessions quickly.
 
-Extensible: Easily integrate with various AI frameworks and tools.
+* Scalability: Designed to handle large volumes of chat data.
 
-Secure: Ensure data integrity and security.
+* Extensible: Easily integrate with various AI frameworks and tools.
 
-Multiple Implementations: Leverage different backends like Azure AI Search and Cosmos DB to suit your needs.
+* Secure: Ensure data integrity and security.
 
-Getting Started
-To get started with the ChatHistoryManager, follow these steps:
-
-Clone the Repository
-
-bash
-
-Copy
-git clone https://github.com/yourusername/ChatSessionManager.git
-Install Dependencies
-
-bash
-
-Copy
-cd ChatSessionManager
-dotnet restore
-Configuration
-
-Set up your configuration files to include your Azure Cosmos DB and AI Search credentials.
-
-Build and Run
-
-bash
-
-Copy
-dotnet build
-dotnet run
-Implementation Details
-ChatHistoryManager supports two main implementations:
-
-Azure AI Search
-
-Utilizes Azure AI Search for efficient data querying.
-
-Constructor: [FromKeyedServices(nameof(AzureAISearchChatHistoryDataService))] IChatHistoryDataService dataService
-
-Cosmos DB
-
-Utilizes Azure Cosmos DB for scalable and reliable data storage.
-
-Constructor: [FromKeyedServices(nameof(CosmosChatHistoryDataService))] IChatHistoryDataService dataService
-
-Contribution Guidelines
-We welcome contributions! Please follow these steps:
-
-Fork the repository.
-
-Create a new branch (git checkout -b feature-branch).
-
-Commit your changes (git commit -m 'Add some feature').
-
-Push to the branch (git push origin feature-branch).
-
-Open a Pull Request.
-
-License
-This project is licensed under the MIT License - see the [LICENSE](https://license/) file for details.
+* Multiple Implementations: Leverage different backends like Azure AI Search and Cosmos DB to suit your needs.
