@@ -29,4 +29,36 @@ To get started with the ChatHistoryManager, follow these steps:
   * dotnet build
   * dotnet run
 
+# Implementation Details
+### ChatHistoryManager supports two main implementations:
+
+1. Azure AI Search
+
+    Utilizes Azure AI Search for efficient data querying.
+
+    Constructor: [FromKeyedServices(nameof(AzureAISearchChatHistoryDataService))] IChatHistoryDataService dataService
+
+2. Cosmos DB
+
+   Utilizes Azure Cosmos DB for scalable and reliable data storage.
+
+   Constructor: [FromKeyedServices(nameof(CosmosChatHistoryDataService))] IChatHistoryDataService dataService
+
+Contribution Guidelines
+We welcome contributions! Please follow these steps:
+
+Fork the repository.
+
+Create a new branch (git checkout -b feature-branch).
+
+Commit your changes (git commit -m 'Add some feature').
+
+Push to the branch (git push origin feature-branch).
+
+Open a Pull Request.
+
+License
+This project is licensed under the MIT License - see the [LICENSE](https://license/) file for details.
+
+
 
